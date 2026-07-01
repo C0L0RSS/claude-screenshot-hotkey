@@ -1,0 +1,9 @@
+# Compiled Swift binaries (rebuild with swiftc — see README)
+bin/
+*.o
+
+# Built app bundle
+*.app/
+
+# macOS cruft
+.DS_Store
